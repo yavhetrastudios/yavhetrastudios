@@ -4,9 +4,51 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Yavhetra Studios</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #0f1115;
+      color: #f4f4f5;
+      font-family: system-ui, -apple-system, sans-serif;
+      padding: 24px;
+      text-align: center;
+    }
+    .card {
+      max-width: 480px;
+      width: 100%;
+      padding: 40px 28px;
+      border-radius: 16px;
+      background: #181b22;
+      border: 1px solid #2a2f3a;
+    }
+    h1 { font-size: 2rem; margin-bottom: 12px; letter-spacing: 0.5px; }
+    p { color: #a1a1aa; line-height: 1.5; margin-bottom: 24px; }
+    .links { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+    a {
+      color: #fff;
+      text-decoration: none;
+      padding: 10px 18px;
+      border-radius: 10px;
+      background: #2563eb;
+      font-weight: 500;
+      font-size: 0.95rem;
+    }
+    a.secondary { background: #272b36; border: 1px solid #3f4451; }
+    a:hover { opacity: 0.9; }
+  </style>
 </head>
 <body>
-  <h1>Yavhetra Studios</h1>
-  <p>Sitio en construcción.</p>
+  <main class="card">
+    <h1>Yavhetra Studios</h1>
+    <p>Estamos preparando algo nuevo. Muy pronto podrás explorar nuestros proyectos aquí.</p>
+    <div class="links">
+      <a href="mailto:yavhetrastudios@gmail.com">Contacto</a>
+      <a class="secondary" href="https://github.com/yavhetrastudios" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </main>
 </body>
 </html>
